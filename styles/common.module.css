@@ -1,0 +1,263 @@
+.sectionContainer {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.sectionContainerTinted {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: rgba(30, 130, 129, 0.1);
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 32px;
+    gap: 16px;
+}
+
+@media (min-width: 600px) {
+    .sectionHeader {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+.sectionTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #003236;
+    margin-bottom: 8px;
+}
+
+@media (min-width: 900px) {
+    .sectionTitle {
+        font-size: 2rem;
+    }
+}
+
+.sectionSubtitle {
+    font-size: 1rem;
+    color: #666666;
+    font-weight: 400;
+}
+
+.carouselWrapper {
+    position: relative;
+    margin-left: -16px;
+    margin-right: -16px;
+}
+
+@media (min-width: 900px) {
+    .carouselWrapper {
+        margin-left: -50px;
+        margin-right: -50px;
+    }
+}
+
+.carouselContainer {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding-bottom: 16px;
+    scroll-behavior: smooth;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media (min-width: 900px) {
+    .carouselContainer {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+.carouselContainer::-webkit-scrollbar {
+    display: none;
+}
+
+.carouselButton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+@media (min-width: 900px) {
+    .carouselButton {
+        display: flex;
+    }
+}
+
+.carouselButton:hover {
+    background-color: #f5f5f5;
+    transform: translateY(-50%) scale(1.05);
+}
+
+.carouselButtonLeft {
+    left: 50px;
+    margin-left: 8px;
+}
+
+.carouselButtonRight {
+    right: 0;
+    margin-right: 8px;
+}
+
+.carouselItem {
+    flex: 0 0 auto;
+}
+
+.cardContainer {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease;
+}
+
+.cardContainer:hover {
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.flexCenter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flexBetween {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flexColumn {
+    display: flex;
+    flex-direction: column;
+}
+
+.textPrimary {
+    color: #003236;
+}
+
+.textSecondary {
+    color: #666666;
+}
+
+.textWhite {
+    color: white;
+}
+
+.bgPrimary {
+    background-color: #003236;
+}
+
+.bgTeal {
+    background-color: #1E8281;
+}
+
+.bgWhite {
+    background-color: white;
+}
+
+.btnPrimary {
+    background-color: #003236;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btnPrimary:hover {
+    background-color: #004d52;
+}
+
+.btnOutline {
+    background-color: transparent;
+    color: #003236;
+    border: 1px solid #003236;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btnOutline:hover {
+    background-color: rgba(0, 50, 54, 0.05);
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid #003236;
+}
+
+.chipActive {
+    background-color: #003236;
+    color: white;
+}
+
+.chipInactive {
+    background-color: white;
+    color: #003236;
+}
+
+.chipInactive:hover {
+    background-color: rgba(0, 50, 54, 0.05);
+}
+
+.priceText {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #003236;
+}
+
+.strikePrice {
+    text-decoration: line-through;
+    color: #FF0000;
+    font-weight: 500;
+}
+
+.discountBadge {
+    background-color: rgba(76, 175, 80, 0.15);
+    color: #2E7D32;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.hideScrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.hideScrollbar::-webkit-scrollbar {
+    display: none;
+}
